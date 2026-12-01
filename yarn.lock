@@ -2341,7 +2341,7 @@ __metadata:
     "@foxglove/wasm-bz2": 0.1.1
     "@foxglove/wasm-lz4": 1.0.2
     "@foxglove/wasm-zstd": 1.0.1
-    "@mcap/core": 2.0.2
+    "@mcap/core": 2.4.0
     "@protobufjs/base64": 1.1.2
     "@types/protobufjs": "workspace:*"
     flatbuffers: 23.5.26
@@ -2556,7 +2556,7 @@ __metadata:
     "@foxglove/wasm-bz2": 0.1.1
     "@foxglove/wasm-lz4": 1.0.2
     "@foxglove/ws-protocol": 0.7.2
-    "@mcap/core": 2.0.2
+    "@mcap/core": 2.4.0
     "@mui/icons-material": 5.15.5
     "@mui/material": 5.15.6
     "@popperjs/core": ^2.11.8
@@ -3247,14 +3247,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mcap/core@npm:2.0.2":
-  version: 2.0.2
-  resolution: "@mcap/core@npm:2.0.2"
+"@mcap/core@npm:2.4.0":
+  version: 2.4.0
+  resolution: "@mcap/core@npm:2.4.0"
   dependencies:
     "@foxglove/crc": ^0.0.3
-    heap-js: ^2.2.0
-    tslib: ^2.5.0
-  checksum: 8c1f44edbcc9abf98eca6ca630c1012dac395892c8d368843045f7bcd3660cd2f9456211a13891437ef7055fa71b77863ca277a05b06f4b20f9c92eead89adbd
+    heap-js: ^2.7.1
+    tslib: ^2.8.1
+  checksum: 8febdd41d182d2808106f810ded016a38ae90157bed866533e2eb8ffe4b0d028b5558aa26497552fa2a2f0d693e7741dc73048abff827d955fcaba4508eddf10
   languageName: node
   linkType: hard
 
@@ -12351,10 +12351,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"heap-js@npm:^2.2.0":
-  version: 2.2.0
-  resolution: "heap-js@npm:2.2.0"
-  checksum: be89ec49ceac0c55a1cdbbe47b8fad76b43d98468b72e7fb3302f048a796ca8c8e683d59ffe564cc0b5ad31b68770a31bf2f315e3739bd7165ea34d7562a4b6b
+"heap-js@npm:^2.7.1":
+  version: 2.7.3
+  resolution: "heap-js@npm:2.7.3"
+  checksum: a2237a9ef9d92b6fcca5da2367b613035ecdc340aa4ddde4d47125dda705deaa7afd22313c1846f779963d797776ac08d4bf58621cb941b78b8caad4c36ac1ef
   languageName: node
   linkType: hard
 
@@ -19540,6 +19540,13 @@ __metadata:
   version: 1.14.1
   resolution: "tslib@npm:1.14.1"
   checksum: dbe628ef87f66691d5d2959b3e41b9ca0045c3ee3c7c7b906cc1e328b39f199bb1ad9e671c39025bd56122ac57dfbf7385a94843b1cc07c60a4db74795829acd
+  languageName: node
+  linkType: hard
+
+"tslib@npm:^2.8.1":
+  version: 2.9.1
+  resolution: "tslib@npm:2.9.1"
+  checksum: 40f590cef617a6ad220ac521a0dd8b8c48faf1494468c195c792dc212b293260b7606ffd505aa52328a07954304e5c2631eb8f884034db2286a98efd1aa1686f
   languageName: node
   linkType: hard
 
